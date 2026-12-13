@@ -3,7 +3,7 @@
 
 package:
   name: r-palette
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f5f778478af4316b8526cecf2382a6cd1aa02ad7367ed9a0eaf2a3341eca8d21
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
